@@ -4,7 +4,9 @@
 
 [https://nodejs.org/](https://nodejs.org/)
 
-### Install Visual Studio 2010
+### Install Visual Studio 2010 Express
+You need a Microsoft Account or to create one to download VS2010 Express
+
 [https://app.vssps.visualstudio.com/profile/review?download=true&family=VisualStudioCExpress&release=VisualStudio2010](https://app.vssps.visualstudio.com/profile/review?download=true&family=VisualStudioCExpress&release=VisualStudio2010)
 
 ### Install Python27
