@@ -4,6 +4,7 @@ Here you'll find descriptions for open development efforts as well as some usefu
 
 ### How-tos
 * [Install DemocracyOS](https://github.com/DemocracyOS/app/wiki/Installation) (start here!)
+* [Install DemocracyOS on Windows](https://github.com/UKDemocracyOS/app/wiki/Windows-Installation)
 * [How to add configuration settings](https://github.com/DemocracyOS/app/wiki/How-to-add-configuration-settings)
 * [How to develop a Component for Democracy OS](https://github.com/DemocracyOS/app/wiki/How-to-Component-at-DemocracyOS)
 * [How to release a new version](https://github.com/DemocracyOS/app/wiki/How-to-release-a-new-version-of-DemocracyOS)
