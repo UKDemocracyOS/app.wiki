@@ -25,9 +25,7 @@ You need a Microsoft Account or to create one to download VS2010 Express
 
 Goto `C:\Program Files\MongoDB\Server\3.0\bin`
 
-And run
-
-    mongod.exe
+And run `mongod.exe`
 
 ### Install node-gyp
 
